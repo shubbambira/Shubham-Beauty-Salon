@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shubham Beauty Salon | Chopasani Housing Board, Jodhpur</title>
+  <meta name="description" content="Shubham Beauty Salon at Jwala Vihar, Opposite 3rd Puliya Petrol Pump, Chopasani Housing Board, Jodhpur. Hair cutting, hair colour, beard shaving, and beard styling. Open 8:00 AM to 8:00 PM (Closed Tuesday).">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-name">Shubham Beauty Salon</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services &amp; Rates</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#book-slot" class="nav-link">Book Slot</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-location">Chopasani Housing Board, Jodhpur</p>
+          <h1 class="hero-title">Shubham Beauty Salon</h1>
+          <p class="timings-badge">Open 8:00 AM – 8:00 PM | Closed Tuesday</p>
+          <p class="hero-subtitle">
+            Everyday hair cutting, hair colour, beard shaving, and beard styling at Jwala Vihar,
+            Opposite 3rd Puliya Petrol Pump. Walk in during open hours or send a slot inquiry on WhatsApp.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">View Rate Card</a>
+            <a
+              href="https://wa.me/919414701270"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Call / WhatsApp
+            </a>
+          </div>
+          <p class="hero-phone-note">
+            Direct Phone: <a href="tel:+919414701270" class="inline-link">+91 9414701270</a>
+          </p>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="images/20261208_160712.jpg"
+            alt="Shubham Beauty Salon shop signboard and entrance at Jwala Vihar, Jodhpur"
+            class="hero-image"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Shubham Beauty Salon</h2>
+        </div>
+        <div class="card about-card">
+          <p>
+            Located at Jwala Vihar, Opposite 3rd Puliya Petrol Pump in Chopasani Housing Board, Jodhpur,
+            Shubham Beauty Salon is run by Mohan Lal Bhati. We provide dependable everyday grooming in a
+            clean, straightforward workspace with clear rates for hair cutting, hair colour, beard shaving,
+            and beard styling.
+          </p>
+          <p>
+            Nearby residents and daily commuters can walk in directly between 8:00 AM and 8:00 PM on all
+            open days (we remain closed on Tuesday). If you prefer to check availability before visiting,
+            you can send a quick slot inquiry online or message us on WhatsApp.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Rate Card Section -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Services &amp; Rate Card</h2>
+          <p class="section-subtitle">Transparent standard rates in INR. Filter by category below.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter services by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="Hair" aria-pressed="false">Hair</button>
+          <button type="button" class="filter-btn" data-filter="Beard" aria-pressed="false">Beard</button>
+        </div>
+
+        <div class="card table-card">
+          <div class="table-responsive">
+            <table class="rate-table" id="rateTable">
+              <thead>
+                <tr>
+                  <th scope="col">Service</th>
+                  <th scope="col">Category</th>
+                  <th scope="col" class="rate-col">Rate (&#8377;)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-category="Hair">
+                  <td>Hair Cutting</td>
+                  <td><span class="category-tag">Hair</span></td>
+                  <td class="rate-col">&#8377;200</td>
+                </tr>
+                <tr data-category="Hair">
+                  <td>Hair Colour</td>
+                  <td><span class="category-tag">Hair</span></td>
+                  <td class="rate-col">&#8377;250</td>
+                </tr>
+                <tr data-category="Beard">
+                  <td>Beard Shaving</td>
+                  <td><span class="category-tag">Beard</span></td>
+                  <td class="rate-col">&#8377;150</td>
+                </tr>
+                <tr data-category="Beard">
+                  <td>Beard Styling</td>
+                  <td><span class="category-tag">Beard</span></td>
+                  <td class="rate-col">&#8377;120</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="rate-note">
+            Looking for other hair or grooming services? Call or WhatsApp us on
+            <a href="tel:+919414701270" class="inline-link">+91 94147 01270</a> for details and rates.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop Gallery Section -->
+    <section id="gallery" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Shop Gallery</h2>
+          <p class="section-subtitle">Real photos of our shop front, seating, and grooming stations.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="card gallery-item">
+            <div class="gallery-image-wrap">
+              <img
+                src="images/20261208_160712.jpg"
+                alt="Shubham Beauty Salon signboard above the entrance"
+                class="gallery-image"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-caption">Shop Front Signboard</figcaption>
+          </figure>
+
+          <figure class="card gallery-item">
+            <div class="gallery-image-wrap">
+              <img
+                src="images/20261208_160714.jpg"
+                alt="Exterior view of Shubham Beauty Salon at Jwala Vihar, Chopasani Housing Board"
+                class="gallery-image"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-caption">Salon Exterior, Jwala Vihar</figcaption>
+          </figure>
+
+          <figure class="card gallery-item">
+            <div class="gallery-image-wrap">
+              <img
+                src="images/20261208_171550.jpg"
+                alt="Inside view of Shubham Beauty Salon showing seating bench and grooming chairs"
+                class="gallery-image"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-caption">Salon Interior &amp; Waiting Area</figcaption>
+          </figure>
+
+          <figure class="card gallery-item">
+            <div class="gallery-image-wrap">
+              <img
+                src="images/20261208_171605.jpg"
+                alt="Grooming chairs and mirror cabinets inside Shubham Beauty Salon"
+                class="gallery-image"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-caption">Grooming Chairs &amp; Mirror Stations</figcaption>
+          </figure>
+
+          <figure class="card gallery-item">
+            <div class="gallery-image-wrap">
+              <img
+                src="images/20261208_171602.jpg"
+                alt="Close-up view of salon chairs and mirror counter"
+                class="gallery-image"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-caption">Styling Station &amp; Tools</figcaption>
+          </figure>
+
+          <figure class="card gallery-item">
+            <div class="gallery-image-wrap">
+              <img
+                src="images/20261208_160749.jpg"
+                alt="Clean tiled floor and workspace inside the salon"
+                class="gallery-image"
+                loading="lazy"
+              >
+            </div>
+            <figcaption class="gallery-caption">Workspace View</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment / Slot Inquiry Section -->
+    <section id="book-slot" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Book a Slot / Inquiry</h2>
+          <p class="section-subtitle">
+            Send your preferred day and time on WhatsApp. Open 8:00 AM – 8:00 PM (Closed on Tuesday).
+          </p>
+        </div>
+
+        <div class="card form-card">
+          <form id="slotForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="customerName" class="form-label">Customer Name</label>
+                <input
+                  type="text"
+                  id="customerName"
+                  name="customerName"
+                  class="form-control"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="mobileNumber" class="form-label">Mobile Number</label>
+                <input
+                  type="tel"
+                  id="mobileNumber"
+                  name="mobileNumber"
+                  class="form-control"
+                  placeholder="10-digit mobile number"
+                  inputmode="numeric"
+                  maxlength="10"
+                  autocomplete="tel-national"
+                  required
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="serviceSelect" class="form-label">Service</label>
+                <select id="serviceSelect" name="serviceSelect" class="form-control" required>
+                  <option value="Hair Cutting (₹200)">Hair Cutting (&#8377;200)</option>
+                  <option value="Hair Colour (₹250)">Hair Colour (&#8377;250)</option>
+                  <option value="Beard Shaving (₹150)">Beard Shaving (&#8377;150)</option>
+                  <option value="Beard Styling (₹120)">Beard Styling (&#8377;120)</option>
+                  <option value="Other Services (Enquire on Call)">Other Services (Enquire on Call)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="preferredDay" class="form-label">Preferred Day (Closed Tuesday)</label>
+                <select id="preferredDay" name="preferredDay" class="form-control" required>
+                  <option value="Monday">Monday</option>
+                  <option value="Wednesday">Wednesday</option>
+                  <option value="Thursday">Thursday</option>
+                  <option value="Friday">Friday</option>
+                  <option value="Saturday">Saturday</option>
+                  <option value="Sunday">Sunday</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="preferredTime" class="form-label">Preferred Time (8:00 AM – 7:30 PM)</label>
+                <select id="preferredTime" name="preferredTime" class="form-control" required>
+                  <option value="8:00 AM">8:00 AM</option>
+                  <option value="8:30 AM">8:30 AM</option>
+                  <option value="9:00 AM">9:00 AM</option>
+                  <option value="9:30 AM">9:30 AM</option>
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="10:30 AM">10:30 AM</option>
+                  <option value="11:00 AM">11:00 AM</option>
+                  <option value="11:30 AM">11:30 AM</option>
+                  <option value="12:00 PM">12:00 PM</option>
+                  <option value="12:30 PM">12:30 PM</option>
+                  <option value="1:00 PM">1:00 PM</option>
+                  <option value="1:30 PM">1:30 PM</option>
+                  <option value="2:00 PM">2:00 PM</option>
+                  <option value="2:30 PM">2:30 PM</option>
+                  <option value="3:00 PM">3:00 PM</option>
+                  <option value="3:30 PM">3:30 PM</option>
+                  <option value="4:00 PM">4:00 PM</option>
+                  <option value="4:30 PM">4:30 PM</option>
+                  <option value="5:00 PM">5:00 PM</option>
+                  <option value="5:30 PM">5:30 PM</option>
+                  <option value="6:00 PM">6:00 PM</option>
+                  <option value="6:30 PM">6:30 PM</option>
+                  <option value="7:00 PM">7:00 PM</option>
+                  <option value="7:30 PM">7:30 PM</option>
+                </select>
+              </div>
+            </div>
+
+            <div id="formError" class="form-feedback form-error" role="alert" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Slot Inquiry on WhatsApp</button>
+            </div>
+          </form>
+
+          <div id="formConfirmation" class="form-feedback form-success" role="status" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Contact &amp; Location</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card">
+            <h3 class="contact-heading">Shubham Beauty Salon</h3>
+            <dl class="contact-list">
+              <div class="contact-row">
+                <dt>Owner</dt>
+                <dd>Mohan Lal Bhati</dd>
+              </div>
+              <div class="contact-row">
+                <dt>Address</dt>
+                <dd>Jwala Vihar, Opposite 3rd Puliya Petrol Pump, Chopasani Housing Board, Jodhpur, Rajasthan</dd>
+              </div>
+              <div class="contact-row">
+                <dt>Phone &amp; WhatsApp</dt>
+                <dd>
+                  <a href="tel:+919414701270" class="inline-link">+91 9414701270</a>
+                </dd>
+              </div>
+              <div class="contact-row">
+                <dt>Timings</dt>
+                <dd>8:00 AM – 8:00 PM (Closed on Tuesday)</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="card contact-actions-card">
+            <h3 class="contact-heading">Visit or Message Us</h3>
+            <p class="contact-copy">
+              Easy to reach near 3rd Puliya Petrol Pump in Chopasani Housing Board. Use the links below
+              to open directions or connect directly.
+            </p>
+            <div class="contact-buttons">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Jwala+Vihar+3rd+Puliya+Chopasani+Housing+Board+Jodhpur"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Open in Google Maps
+              </a>
+              <a href="tel:+919414701270" class="btn btn-secondary">Call +91 9414701270</a>
+              <a
+                href="https://wa.me/919414701270"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Message on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Simple Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">Shubham Beauty Salon &mdash; Owner: Mohan Lal Bhati</p>
+      <p class="footer-meta">
+        Jwala Vihar, Opposite 3rd Puliya Petrol Pump, Chopasani Housing Board, Jodhpur, Rajasthan &middot;
+        8:00 AM – 8:00 PM (Closed Tuesday) &middot;
+        <a href="tel:+919414701270" class="footer-link">+91 9414701270</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick-Link Button -->
+  <a
+    href="https://wa.me/919414701270"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="Chat with Shubham Beauty Salon on WhatsApp"
+  >
+    WhatsApp
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
